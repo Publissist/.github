@@ -38,6 +38,9 @@ Le même produit s'utilise de deux façons :
 - **Mise en route en une page** — au premier lancement, l'instance crée le compte de son propriétaire, sa première organisation et son premier projet.
 - **Organisations, projets, membres** — quatre rôles (propriétaire, administrateur, rédacteur, lecteur), des invitations par lien, et la création d'organisations par chaque membre.
 - **Comptes protégés** — mot de passe, connexion par Google ou GitHub, double authentification obligatoire pour qui administre.
+- **Une navigation qui range le travail** — chaque espace a sa barre latérale (le projet et son organisation, les Paramètres de l'instance, le compte), et le choix de l'organisation et du projet reste en haut de l'écran.
+- **Notifications en temps réel** — une cloche qui reçoit tout sans recharger la page, un historique, et des e-mails au choix de chaque compte.
+- **Paramètres de l'instance** — qui l'administre, et l'envoi de ses e-mails : le serveur se règle dans l'interface, un essai dit aussitôt si tout fonctionne.
 - **Cloisonnement par la base** — sur une instance partagée, PostgreSQL ne laisse une organisation voir et modifier que ses propres données, quelle que soit la requête.
 - **Installation générique** — une instance tient en quatre conteneurs et un domaine, derrière le reverse proxy de son choix ; elle applique elle-même ses mises à jour de base au démarrage.
 - **Deux langues** — français et anglais, dans toute l'interface.
